@@ -138,9 +138,9 @@ The low-FPR panel shows why ROC-AUC fails to separate XGBoost from logistic regr
 
 *Left:* reliability diagram with log-spaced bins. Bins that contain no frauds sit on the $10^{-6}$ floor. *Right:* the per-transaction logit shift caused by re-weighting is centred at 5.0, not the theoretical 6.36. The proposition assumes a well-specified model, and the linear model is misspecified, so re-weighting also tilts the slope.
 
-### 4.4 Cost-sensitive decisions ($c_a=€5$; the no-alert policy loses €60,128)
+### 4.4 Cost-sensitive decisions (review cost $c_a$ = €5; the no-alert policy loses €60,128)
 
-| Model | Bayes rule $\hat\eta\,a>c_a$ | fixed $\hat p>0.5$ |
+| Model | Bayes rule $\hat\eta \cdot a \gt c_a$ | fixed $\hat p \gt 0.5$ |
 |---|---|---|
 | Scratch-LR (unweighted) | 71.8% | 45.5% |
 | Scratch-LR (balanced), uncorrected | **−342.1%** (53,093 alerts) | 24.1% |
