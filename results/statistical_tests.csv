@@ -1,0 +1,6 @@
+A vs B,ΔAP (fold mean),corrected-t 95% CI,p (corrected t),ΔAP bootstrap 95% CI,ΔROC-AUC,p (DeLong)
+XGBoost  vs  Scratch-LR (balanced),+0.1142,"[+0.0560, +0.1724]",0.00163,"[+0.0856, +0.1480]",+0.0043,0.151
+XGBoost  vs  Random Forest,+0.0286,"[+0.0095, +0.0476]",0.00808,"[+0.0154, +0.0379]",+0.0262,3.42e-07
+Scratch-LR (balanced)  vs  Scratch-LR (unweighted),-0.0138,"[-0.0395, +0.0119]",0.257,"[-0.0317, -0.0016]",+0.0007,0.789
+"Scratch-LR (focal, γ=2)  vs  Scratch-LR (unweighted)",-0.0102,"[-0.0191, -0.0013]",0.0288,"[-0.0145, -0.0064]",-0.0015,0.000571
+Scratch-LR (balanced)  vs  sklearn-LR (balanced),-0.0005,"[-0.0019, +0.0009]",0.444,"[-0.0015, +0.0013]",+0.0001,0.269

@@ -1,0 +1,433 @@
+{
+ "main": [
+  {
+   "model": "Scratch-LR (unweighted)",
+   "PR-AUC (AP) fold mean ± sd": "0.761 ± 0.024",
+   "AP OOF [95% CI]": "0.760 [0.720, 0.795]",
+   "ROC-AUC fold mean ± sd": "0.9761 ± 0.0074",
+   "ROC-AUC OOF [95% CI]": "0.9762 [0.9677, 0.9839]",
+   "Brier ×1e3": "0.704",
+   "fit time (s)": "1.4"
+  },
+  {
+   "model": "Scratch-LR (balanced)",
+   "PR-AUC (AP) fold mean ± sd": "0.747 ± 0.031",
+   "AP OOF [95% CI]": "0.743 [0.701, 0.785]",
+   "ROC-AUC fold mean ± sd": "0.9775 ± 0.0061",
+   "ROC-AUC OOF [95% CI]": "0.9769 [0.9675, 0.9848]",
+   "Brier ×1e3": "23.507",
+   "fit time (s)": "1.7"
+  },
+  {
+   "model": "Scratch-LR (focal, γ=2)",
+   "PR-AUC (AP) fold mean ± sd": "0.751 ± 0.022",
+   "AP OOF [95% CI]": "0.749 [0.710, 0.785]",
+   "ROC-AUC fold mean ± sd": "0.9749 ± 0.0078",
+   "ROC-AUC OOF [95% CI]": "0.9748 [0.9661, 0.9828]",
+   "Brier ×1e3": "2.979",
+   "fit time (s)": "17.1"
+  },
+  {
+   "model": "sklearn-LR (balanced)",
+   "PR-AUC (AP) fold mean ± sd": "0.748 ± 0.030",
+   "AP OOF [95% CI]": "0.743 [0.701, 0.785]",
+   "ROC-AUC fold mean ± sd": "0.9774 ± 0.0061",
+   "ROC-AUC OOF [95% CI]": "0.9768 [0.9674, 0.9848]",
+   "Brier ×1e3": "23.551",
+   "fit time (s)": "1.0"
+  },
+  {
+   "model": "Random Forest",
+   "PR-AUC (AP) fold mean ± sd": "0.833 ± 0.025",
+   "AP OOF [95% CI]": "0.833 [0.802, 0.861]",
+   "ROC-AUC fold mean ± sd": "0.9549 ± 0.0112",
+   "ROC-AUC OOF [95% CI]": "0.9550 [0.9468, 0.9720]",
+   "Brier ×1e3": "0.477",
+   "fit time (s)": "26.5"
+  },
+  {
+   "model": "XGBoost",
+   "PR-AUC (AP) fold mean ± sd": "0.861 ± 0.023",
+   "AP OOF [95% CI]": "0.859 [0.828, 0.886]",
+   "ROC-AUC fold mean ± sd": "0.9830 ± 0.0059",
+   "ROC-AUC OOF [95% CI]": "0.9812 [0.9735, 0.9881]",
+   "Brier ×1e3": "0.376",
+   "fit time (s)": "9.5"
+  }
+ ],
+ "tests": [
+  {
+   "A vs B": "XGBoost  vs  Scratch-LR (balanced)",
+   "ΔAP (fold mean)": "+0.1142",
+   "corrected-t 95% CI": "[+0.0560, +0.1724]",
+   "p (corrected t)": "0.00163",
+   "ΔAP bootstrap 95% CI": "[+0.0856, +0.1480]",
+   "ΔROC-AUC": "+0.0043",
+   "p (DeLong)": "0.151"
+  },
+  {
+   "A vs B": "XGBoost  vs  Random Forest",
+   "ΔAP (fold mean)": "+0.0286",
+   "corrected-t 95% CI": "[+0.0095, +0.0476]",
+   "p (corrected t)": "0.00808",
+   "ΔAP bootstrap 95% CI": "[+0.0154, +0.0379]",
+   "ΔROC-AUC": "+0.0262",
+   "p (DeLong)": "3.42e-07"
+  },
+  {
+   "A vs B": "Scratch-LR (balanced)  vs  Scratch-LR (unweighted)",
+   "ΔAP (fold mean)": "-0.0138",
+   "corrected-t 95% CI": "[-0.0395, +0.0119]",
+   "p (corrected t)": "0.257",
+   "ΔAP bootstrap 95% CI": "[-0.0317, -0.0016]",
+   "ΔROC-AUC": "+0.0007",
+   "p (DeLong)": "0.789"
+  },
+  {
+   "A vs B": "Scratch-LR (focal, γ=2)  vs  Scratch-LR (unweighted)",
+   "ΔAP (fold mean)": "-0.0102",
+   "corrected-t 95% CI": "[-0.0191, -0.0013]",
+   "p (corrected t)": "0.0288",
+   "ΔAP bootstrap 95% CI": "[-0.0145, -0.0064]",
+   "ΔROC-AUC": "-0.0015",
+   "p (DeLong)": "0.000571"
+  },
+  {
+   "A vs B": "Scratch-LR (balanced)  vs  sklearn-LR (balanced)",
+   "ΔAP (fold mean)": "-0.0005",
+   "corrected-t 95% CI": "[-0.0019, +0.0009]",
+   "p (corrected t)": "0.444",
+   "ΔAP bootstrap 95% CI": "[-0.0015, +0.0013]",
+   "ΔROC-AUC": "+0.0001",
+   "p (DeLong)": "0.269"
+  }
+ ],
+ "calibration": [
+  {
+   "model": "Scratch-LR (unweighted)",
+   "AP": 0.7598,
+   "ROC-AUC": 0.9762,
+   "Brier ×1e3": 0.7025,
+   "log-loss ×1e3": 4.086,
+   "ECE ×1e3": 0.4761,
+   "mean p̂ / π": 1.0
+  },
+  {
+   "model": "Scratch-LR (balanced)",
+   "AP": 0.7427,
+   "ROC-AUC": 0.9769,
+   "Brier ×1e3": 23.5913,
+   "log-loss ×1e3": 108.386,
+   "ECE ×1e3": 76.9843,
+   "mean p̂ / π": 45.56
+  },
+  {
+   "model": "Scratch-LR (balanced) + prior correction",
+   "AP": 0.7427,
+   "ROC-AUC": 0.9769,
+   "Brier ×1e3": 0.8354,
+   "log-loss ×1e3": 6.558,
+   "ECE ×1e3": 0.6983,
+   "mean p̂ / π": 1.37
+  },
+  {
+   "model": "Scratch-LR (focal, γ=2)",
+   "AP": 0.7493,
+   "ROC-AUC": 0.9748,
+   "Brier ×1e3": 2.9826,
+   "log-loss ×1e3": 46.933,
+   "ECE ×1e3": 43.6279,
+   "mean p̂ / π": 26.09
+  },
+  {
+   "model": "Random Forest",
+   "AP": 0.8326,
+   "ROC-AUC": 0.955,
+   "Brier ×1e3": 0.4739,
+   "log-loss ×1e3": 3.953,
+   "ECE ×1e3": 0.5836,
+   "mean p̂ / π": 1.0
+  },
+  {
+   "model": "XGBoost",
+   "AP": 0.8594,
+   "ROC-AUC": 0.9812,
+   "Brier ×1e3": 0.3735,
+   "log-loss ×1e3": 2.647,
+   "ECE ×1e3": 0.2423,
+   "mean p̂ / π": 0.87
+  }
+ ],
+ "cost_base": 60127.97,
+ "cost": [
+  {
+   "model": "Scratch-LR (unweighted)",
+   "rule": "Bayes η̂·a > c_a",
+   "alerts": 495,
+   "frauds caught": 197,
+   "cost (€)": 16966,
+   "savings": "71.8%"
+  },
+  {
+   "model": "Scratch-LR (unweighted)",
+   "rule": "fixed p̂ > 0.5",
+   "alerts": 346,
+   "frauds caught": 303,
+   "cost (€)": 32784,
+   "savings": "45.5%"
+  },
+  {
+   "model": "Scratch-LR (balanced)",
+   "rule": "Bayes η̂·a > c_a",
+   "alerts": 53093,
+   "frauds caught": 262,
+   "cost (€)": 265845,
+   "savings": "-342.1%"
+  },
+  {
+   "model": "Scratch-LR (balanced)",
+   "rule": "fixed p̂ > 0.5",
+   "alerts": 7402,
+   "frauds caught": 447,
+   "cost (€)": 45650,
+   "savings": "24.1%"
+  },
+  {
+   "model": "Scratch-LR (balanced) + prior correction",
+   "rule": "Bayes η̂·a > c_a",
+   "alerts": 920,
+   "frauds caught": 225,
+   "cost (€)": 17205,
+   "savings": "71.4%"
+  },
+  {
+   "model": "Scratch-LR (balanced) + prior correction",
+   "rule": "fixed p̂ > 0.5",
+   "alerts": 566,
+   "frauds caught": 402,
+   "cost (€)": 17373,
+   "savings": "71.1%"
+  },
+  {
+   "model": "Scratch-LR (focal, γ=2)",
+   "rule": "Bayes η̂·a > c_a",
+   "alerts": 50683,
+   "frauds caught": 234,
+   "cost (€)": 254313,
+   "savings": "-323.0%"
+  },
+  {
+   "model": "Scratch-LR (focal, γ=2)",
+   "rule": "fixed p̂ > 0.5",
+   "alerts": 332,
+   "frauds caught": 285,
+   "cost (€)": 35961,
+   "savings": "40.2%"
+  },
+  {
+   "model": "Random Forest",
+   "rule": "Bayes η̂·a > c_a",
+   "alerts": 1552,
+   "frauds caught": 221,
+   "cost (€)": 20336,
+   "savings": "66.2%"
+  },
+  {
+   "model": "Random Forest",
+   "rule": "fixed p̂ > 0.5",
+   "alerts": 402,
+   "frauds caught": 371,
+   "cost (€)": 20498,
+   "savings": "65.9%"
+  },
+  {
+   "model": "XGBoost",
+   "rule": "Bayes η̂·a > c_a",
+   "alerts": 363,
+   "frauds caught": 219,
+   "cost (€)": 15631,
+   "savings": "74.0%"
+  },
+  {
+   "model": "XGBoost",
+   "rule": "fixed p̂ > 0.5",
+   "alerts": 405,
+   "frauds caught": 387,
+   "cost (€)": 17087,
+   "savings": "71.6%"
+  }
+ ],
+ "ablation": [
+  {
+   "factor": "A: λ",
+   "setting": "λ=0",
+   "AP mean": 0.7443,
+   "AP sd": 0.0177,
+   "ROC-AUC mean": 0.9774
+  },
+  {
+   "factor": "A: λ",
+   "setting": "λ=1e-05",
+   "AP mean": 0.7442,
+   "AP sd": 0.0176,
+   "ROC-AUC mean": 0.9774
+  },
+  {
+   "factor": "A: λ",
+   "setting": "λ=0.0001",
+   "AP mean": 0.7432,
+   "AP sd": 0.0179,
+   "ROC-AUC mean": 0.9774
+  },
+  {
+   "factor": "A: λ",
+   "setting": "λ=0.001",
+   "AP mean": 0.7367,
+   "AP sd": 0.02,
+   "ROC-AUC mean": 0.9776
+  },
+  {
+   "factor": "A: λ",
+   "setting": "λ=0.01",
+   "AP mean": 0.7143,
+   "AP sd": 0.0231,
+   "ROC-AUC mean": 0.9786
+  },
+  {
+   "factor": "A: λ",
+   "setting": "λ=0.1",
+   "AP mean": 0.7226,
+   "AP sd": 0.0192,
+   "ROC-AUC mean": 0.9792
+  },
+  {
+   "factor": "B: imbalance",
+   "setting": "none",
+   "AP mean": 0.7607,
+   "AP sd": 0.0219,
+   "ROC-AUC mean": 0.9761
+  },
+  {
+   "factor": "B: imbalance",
+   "setting": "sqrt-balanced",
+   "AP mean": 0.7595,
+   "AP sd": 0.0172,
+   "ROC-AUC mean": 0.9787
+  },
+  {
+   "factor": "B: imbalance",
+   "setting": "balanced",
+   "AP mean": 0.7432,
+   "AP sd": 0.0179,
+   "ROC-AUC mean": 0.9774
+  },
+  {
+   "factor": "B: imbalance",
+   "setting": "focal γ=0.5",
+   "AP mean": 0.7606,
+   "AP sd": 0.0219,
+   "ROC-AUC mean": 0.9757
+  },
+  {
+   "factor": "B: imbalance",
+   "setting": "focal γ=1",
+   "AP mean": 0.759,
+   "AP sd": 0.0215,
+   "ROC-AUC mean": 0.9754
+  },
+  {
+   "factor": "B: imbalance",
+   "setting": "focal γ=2",
+   "AP mean": 0.7502,
+   "AP sd": 0.0232,
+   "ROC-AUC mean": 0.9747
+  },
+  {
+   "factor": "B: imbalance",
+   "setting": "focal γ=5",
+   "AP mean": 0.7222,
+   "AP sd": 0.0218,
+   "ROC-AUC mean": 0.9754
+  },
+  {
+   "factor": "C: features",
+   "setting": "PCA only (28)",
+   "AP mean": 0.743,
+   "AP sd": 0.0186,
+   "ROC-AUC mean": 0.9784
+  },
+  {
+   "factor": "C: features",
+   "setting": "PCA + log-amount (29)",
+   "AP mean": 0.7434,
+   "AP sd": 0.0184,
+   "ROC-AUC mean": 0.9773
+  },
+  {
+   "factor": "C: features",
+   "setting": "full (31)",
+   "AP mean": 0.7432,
+   "AP sd": 0.0179,
+   "ROC-AUC mean": 0.9774
+  },
+  {
+   "factor": "D: optimiser",
+   "setting": "GD, 300 it",
+   "AP mean": 0.7469,
+   "AP sd": 0.0248,
+   "ROC-AUC mean": 0.9784
+  },
+  {
+   "factor": "D: optimiser",
+   "setting": "Nesterov+restart, 300 it",
+   "AP mean": 0.7349,
+   "AP sd": 0.0197,
+   "ROC-AUC mean": 0.9771
+  },
+  {
+   "factor": "D: optimiser",
+   "setting": "Newton (converged)",
+   "AP mean": 0.7432,
+   "AP sd": 0.0179,
+   "ROC-AUC mean": 0.9774
+  }
+ ],
+ "temporal": [
+  {
+   "model": "Scratch-LR (unweighted)",
+   "AP temporal": "0.755 [0.670, 0.838]",
+   "AP random-CV (mean)": "0.761",
+   "ROC-AUC temporal": "0.9798"
+  },
+  {
+   "model": "Scratch-LR (balanced)",
+   "AP temporal": "0.752 [0.647, 0.858]",
+   "AP random-CV (mean)": "0.747",
+   "ROC-AUC temporal": "0.9855"
+  },
+  {
+   "model": "Scratch-LR (focal, γ=2)",
+   "AP temporal": "0.730 [0.637, 0.816]",
+   "AP random-CV (mean)": "0.751",
+   "ROC-AUC temporal": "0.9784"
+  },
+  {
+   "model": "sklearn-LR (balanced)",
+   "AP temporal": "0.753 [0.648, 0.859]",
+   "AP random-CV (mean)": "0.748",
+   "ROC-AUC temporal": "0.9856"
+  },
+  {
+   "model": "Random Forest",
+   "AP temporal": "0.775 [0.681, 0.861]",
+   "AP random-CV (mean)": "0.833",
+   "ROC-AUC temporal": "0.9530"
+  },
+  {
+   "model": "XGBoost",
+   "AP temporal": "0.798 [0.707, 0.881]",
+   "AP random-CV (mean)": "0.861",
+   "ROC-AUC temporal": "0.9850"
+  }
+ ]
+}

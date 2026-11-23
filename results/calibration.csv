@@ -1,0 +1,7 @@
+model,AP,ROC-AUC,Brier ×1e3,log-loss ×1e3,ECE ×1e3,mean p̂ / π
+Scratch-LR (unweighted),0.7598,0.9762,0.7025,4.086,0.4761,1.0
+Scratch-LR (balanced),0.7427,0.9769,23.5913,108.386,76.9843,45.56
+Scratch-LR (balanced) + prior correction,0.7427,0.9769,0.8354,6.558,0.6983,1.37
+"Scratch-LR (focal, γ=2)",0.7493,0.9748,2.9826,46.933,43.6279,26.09
+Random Forest,0.8326,0.955,0.4739,3.953,0.5836,1.0
+XGBoost,0.8594,0.9812,0.3735,2.647,0.2423,0.87

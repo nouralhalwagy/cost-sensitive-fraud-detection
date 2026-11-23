@@ -1,0 +1,13 @@
+model,rule,alerts,frauds caught,cost (€),savings
+Scratch-LR (unweighted),Bayes η̂·a > c_a,495,197,16966,71.8%
+Scratch-LR (unweighted),fixed p̂ > 0.5,346,303,32784,45.5%
+Scratch-LR (balanced),Bayes η̂·a > c_a,53093,262,265845,-342.1%
+Scratch-LR (balanced),fixed p̂ > 0.5,7402,447,45650,24.1%
+Scratch-LR (balanced) + prior correction,Bayes η̂·a > c_a,920,225,17205,71.4%
+Scratch-LR (balanced) + prior correction,fixed p̂ > 0.5,566,402,17373,71.1%
+"Scratch-LR (focal, γ=2)",Bayes η̂·a > c_a,50683,234,254313,-323.0%
+"Scratch-LR (focal, γ=2)",fixed p̂ > 0.5,332,285,35961,40.2%
+Random Forest,Bayes η̂·a > c_a,1552,221,20336,66.2%
+Random Forest,fixed p̂ > 0.5,402,371,20498,65.9%
+XGBoost,Bayes η̂·a > c_a,363,219,15631,74.0%
+XGBoost,fixed p̂ > 0.5,405,387,17087,71.6%
