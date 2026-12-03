@@ -10,7 +10,7 @@
 
 ## Abstract
 
-Fraud detection is a decision problem under extreme class imbalance: here 0.173% of 284,807 transactions are fraudulent. A useful model must rank transactions well *and* output calibrated probabilities that can feed a cost-sensitive decision rule. We derive weighted, $\ell_2$-regularised logistic regression and focal loss from first principles, implement both in NumPy with two solvers (Nesterov-accelerated gradient with adaptive restart, and damped Newton/IRLS), and verify them against scikit-learn to $|\Delta J| = 3\times10^{-14}$. We compare against Random Forest and XGBoost using repeated stratified cross-validation, the corrected resampled $t$-test, DeLong's test and paired bootstrap intervals.
+Fraud detection is a decision problem under extreme class imbalance: here 0.173% of 284,807 transactions are fraudulent. A useful model must rank transactions well *and* output calibrated probabilities that can feed a cost-sensitive decision rule. I derive weighted, $\ell_2$-regularised logistic regression and focal loss from first principles, implement both in NumPy with two solvers (Nesterov-accelerated gradient with adaptive restart, and damped Newton/IRLS), and verify them against scikit-learn to $|\Delta J| = 3\times10^{-14}$. I compare against Random Forest and XGBoost using repeated stratified cross-validation, the corrected resampled $t$-test, DeLong's test and paired bootstrap intervals.
 
 Five findings stand out:
 
